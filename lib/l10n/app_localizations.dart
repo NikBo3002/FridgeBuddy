@@ -101,6 +101,7 @@ class AppLocalizations {
       'editItem': 'Uredi Stavku',
       'itemOptionsFailed': 'Neuspjela operacija stavke.',
       'add':'Dodaj',
+      'freezer':'Zamrzivač',
 
     },
   };

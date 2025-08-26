@@ -36,7 +36,9 @@ class _FridgeScreenState extends State<FridgeScreen> {
                     Padding(
                       padding: const EdgeInsets.all(8.0),
                       child: Text(
-                        section == 'fridge' ? 'Fridge' : 'Freezer',
+                        section == 'fridge'
+                            ? (AppLocalizations.translate('fridge', context) ?? 'Fridge')
+                            : (AppLocalizations.translate('freezer', context) ?? 'Freezer'),
                         style: const TextStyle(
                           fontSize: 20,
                           fontWeight: FontWeight.bold,

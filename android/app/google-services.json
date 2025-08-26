@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "136807002154",
+    "project_id": "fridgebuddy-b559f",
+    "storage_bucket": "fridgebuddy-b559f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136807002154:android:c1a9a6f325ff803922d353",
+        "android_client_info": {
+          "package_name": "com.example.fridge_buddy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "136807002154-no8c52vg0ugm73hqceumta8vu6480k26.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCj5LXSgCk73G4oj6hPBEkep0yPmFaryJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "136807002154-no8c52vg0ugm73hqceumta8vu6480k26.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "136807002154-m7dkm9tt3e6jk0l2t58pq4gh7to91mtr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fridgeBuddy"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

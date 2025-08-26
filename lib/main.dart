@@ -32,12 +32,26 @@ class MyApp extends StatefulWidget {
 }
 
 class _MyAppState extends State<MyApp> {
-  Locale _locale = const Locale('en'); // Default locale
+  Locale _locale = WidgetsBinding.instance.platformDispatcher.locale; // Use device locale as default
 
   void setLocale(Locale locale) {
-    setState(() {
-      _locale = locale;
-    });
+    if (AppLocalizations.supportedLocales.contains(locale)) {
+      setState(() {
+        _locale = locale;
+      });
+    }
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    // Update locale if device locale changes
+    final newLocale = WidgetsBinding.instance.platformDispatcher.locale;
+    if (_locale != newLocale && AppLocalizations.supportedLocales.contains(newLocale)) {
+      setState(() {
+        _locale = newLocale;
+      });
+    }
   }
 
   @override
@@ -72,6 +86,7 @@ class AuthCheck extends StatelessWidget {
         }
         return snapshot.data != null
             ? HomeScreen(setLocale: (locale) {
+                // Pass the setLocale function to HomeScreen to allow locale changes
                 (context as Element).findAncestorStateOfType<_MyAppState>()?.setLocale(locale);
               })
             : const LoginScreen();

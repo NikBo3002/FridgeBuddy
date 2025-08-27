@@ -2,7 +2,6 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:fridge_buddy/l10n/app_localizations.dart';
 import 'package:fridge_buddy/screens/fridge_screen.dart';
-import 'package:fridge_buddy/screens/settings_screen.dart';
 import 'package:fridge_buddy/screens/shopping_list_screen.dart';
 import 'package:fridge_buddy/screens/recipes_screen.dart';
 import 'package:fridge_buddy/screens/profile_screen.dart';
@@ -64,19 +63,6 @@ class _HomeScreenState extends State<HomeScreen> {
           style: const TextStyle(color: Colors.white),
         ),
         leading: Icon(_appBarData[_selectedIndex]['icon'], color: Colors.white),
-        actions: _selectedIndex == 3
-            ? [
-                IconButton(
-                  icon: const Icon(Icons.settings, color: Colors.white),
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(builder: (context) => SettingsScreen(setLocale: widget.setLocale)),
-                    );
-                  },
-                ),
-              ]
-            : null,
       ),
       body: _screens[_selectedIndex],
       bottomNavigationBar: BottomNavigationBar(

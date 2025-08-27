@@ -36,7 +36,13 @@ class _RecipesScreenState extends State<RecipesScreen> {
     'voda': 'water',
     'kruh': 'bread',
     'jaja': 'eggs',
-    // Add more as needed
+    'maslac': 'butter',
+    'piletina': 'chicken',
+    'govedina': 'beef',
+    'svinjetina': 'pork',
+    'riba': 'fish',
+    'krumpir': 'potato',
+    'luk': 'onion',
   };
 
   @override
